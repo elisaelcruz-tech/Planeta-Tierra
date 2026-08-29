@@ -75,9 +75,9 @@ export function Scene({ onPick, marker, focus }: SceneProps) {
       gl={{ antialias: true }}
     >
       <color attach="background" args={['#060b18']} />
-      <ambientLight intensity={0.55} />
-      <directionalLight position={[5, 3, 5]} intensity={2.1} color="#fff6e8" />
-      <directionalLight position={[-6, -2, -4]} intensity={0.35} color="#3fb6d3" />
+      <ambientLight intensity={1.15} />
+      <directionalLight position={[5, 3, 5]} intensity={1.1} color="#fff6e8" />
+      <directionalLight position={[-6, -2, -4]} intensity={0.4} color="#6fc6dd" />
 
       <Stars radius={120} depth={60} count={4500} factor={4} saturation={0} fade speed={0.6} />
 
