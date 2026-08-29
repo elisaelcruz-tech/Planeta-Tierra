@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-panel: var(--panel);
+  --color-border-soft: var(--border-soft);
+  --color-land: var(--land);
+  --color-ocean: var(--ocean);
+}
+
+:root {
+  /* Deep space midnight blue */
+  --background: #060b18;
+  --foreground: #e8edf7;
+  --muted: #8a93a8;
+  --panel: rgba(15, 22, 40, 0.72);
+  --border-soft: rgba(138, 147, 168, 0.18);
+  /* Thematic accents: warm amber for land, cyan for oceans */
+  --land: #e0a458;
+  --ocean: #3fb6d3;
+}
+
+* {
+  border-color: var(--border-soft);
+}
+
+html {
+  background-color: var(--background);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+/* Custom scrollbar for search results */
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: var(--border-soft);
+  border-radius: 999px;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
